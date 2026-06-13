@@ -1,2 +1,14 @@
-# XSS
-Cross-Site Scripting (XSS) is a cybersecurity vulnerability where an attacker injects malicious JavaScript into otherwise trusted websites. When victims visit the compromised page, their browser executes the attacker's script. This grants the attacker the ability to steal sensitive data (like session cookies) or hijack user accounts
+XSS (Cross-Site Scripting) Resources
+
+This repository contains educational materials, notes, and examples related to Cross-Site Scripting (XSS) vulnerabilities.
+Overview
+
+    Category: Web Security / Pentesting
+    Purpose: Educational purposes only.
+
+Topics Covered
+
+    Understanding XSS basics
+    Detection techniques
+    Payload examples
+    Mitigation and defense strategies
